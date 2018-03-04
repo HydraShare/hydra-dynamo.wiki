@@ -29,15 +29,16 @@ A fork is a copy of a repository and can be accomplish in two simple steps
 * Hydra should now appear in the main library on the left
 (Hydra can also be built/installed from the GitHub repo)
 
-### Step 5 - Upload
-* Add a code block node, a directory path node, and a Hydra node to the canvas
-* The code block will contain a series of strings for the file name, file description, version, change log, and tags
-* The directory path should be linked to the location of your hydra fork folder you specified above
-* Your canvas should now look something like the sample below (ignoring the green comments in the code block) 
+### Step 5 - Export
+* Add the Hydra node to the workspace from the library
+* Fill in all the required fields on the nodes UI (file name, description, version, change log, and tags)
+* The directory path should be linked to the location of your hydra fork folder you specified above (ex `C:\Users\Keith\Documents\GitHub\Hydra`)
+* The completed should now look something like the sample below
 ![Hydra Component Image](https://github.com/HydraShare/hydra-dynamo/blob/master/resources/Hydra_Node_Sample.jpg?raw=true)
-* Click the Hydra logo located on the node to produce the necessary files locally in your Hydra fork
-* Return to the GitHub Desktop Client to commit and push your new files to your fork (TODO add visual)
-* [View the results!](http://hydrashare.github.io/hydra/)
+* Save the your Dynamo graph via the `Save` or `SaveAs` menu option (location does not matter)
+* Click the `Share` button located on the node to produce the necessary files locally in your Hydra fork
 
-### Notes for Use:
-If you rename a Hydra, you'll create a new entry. If you want to cull out the older versions (under the earlier names) navigate to your local Hydra folder in the default GitHub location or otherwise), delete the older files there, and then commit and push your changes.  If you happen to name a Hydra instance with the same name as an existing file you will be warned in Dynamo with a pop-up asking if you would like to overwrite the existing files or quit the operation.
+### Step 6 - Push to GitHub
+* Return to the GitHub Desktop Client to review the changes to your local Hydra repo
+* Commit and push the new files to your online fork (TODO add visual)
+* [View the results!](http://hydrashare.github.io/hydra/)
